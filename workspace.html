@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TAKI KHALFI — Personal Workspace and Active Projects">
+<title>THE WORKSPACE | TAKI KHALFI</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<style>
+.workspace-page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 65px 24px 100px;
+  color: #f4f6fb;
+}
+.workspace-hero { margin-bottom: 55px; }
+.workspace-kicker {
+  color: #70aaff;
+  letter-spacing: 3px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.workspace-hero h1 {
+  font-size: clamp(36px, 6vw, 66px);
+  margin: 18px 0;
+  line-height: 1.2;
+}
+.workspace-hero p {
+  color: #aeb8c9;
+  max-width: 720px;
+  line-height: 2;
+  font-size: 17px;
+}
+.workspace-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 22px;
+}
+.workspace-card {
+  background: linear-gradient(145deg, #151e2d, #0c111b);
+  border: 1px solid rgba(120,160,220,.19);
+  border-radius: 18px;
+  padding: 28px;
+  transition: transform .25s ease, border-color .25s ease;
+}
+.workspace-card:hover {
+  transform: translateY(-5px);
+  border-color: #5798ed;
+}
+.workspace-card .number {
+  color: #70aaff;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+.workspace-card h2 { font-size: 25px; margin: 18px 0 12px; }
+.workspace-card p { color: #aeb8c9; line-height: 1.9; }
+.workspace-status {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 8px 13px;
+  border-radius: 30px;
+  color: #9cc5ff;
+  background: rgba(75,140,230,.13);
+  border: 1px solid rgba(100,160,240,.25);
+  font-size: 12px;
+  font-weight: 700;
+}
+.workspace-note {
+  margin-top: 45px;
+  padding: 25px;
+  border-right: 3px solid #5798ed;
+  background: rgba(80,130,200,.07);
+  border-radius: 10px;
+  color: #b9c4d5;
+  line-height: 2;
+}
+.workspace-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 35px;
+}
+.workspace-nav a {
+  color: #dce9ff;
+  text-decoration: none;
+  border: 1px solid rgba(120,160,220,.25);
+  padding: 11px 17px;
+  border-radius: 9px;
+}
+.workspace-nav a:hover { background: rgba(75,140,230,.15); }
+@media(max-width:600px) {
+  .workspace-page { padding: 45px 18px 70px; }
+  .workspace-card { padding: 22px; }
+}
+</style>
+</head>
+<body>
+<main class="workspace-page">
+  <header class="workspace-hero">
+    <span class="workspace-kicker">PERSONAL DIGITAL HEADQUARTERS</span>
+    <h1>مساحة العمل والمشاريع</h1>
+    <p>
+      نافذة على المشاريع والأفكار التي أعمل على تطويرها.
+      مساحة تجمع التخطيط والتجربة والتطوير، وتعرض حالة العمل
+      بوضوح دون تقديم المشاريع غير المكتملة على أنها إنجازات نهائية.
+    </p>
+    <p><strong>THE WORKSPACE — Ideas into Projects.</strong></p>
+  </header>
+
+  <section class="workspace-grid">
+    <article class="workspace-card">
+      <span class="number">PROJECT 01</span>
+      <h2>NexaWorks AI</h2>
+      <p>
+        مشروع منصة لإدارة الأعمال بمساعدة أنظمة الذكاء الاصطناعي،
+        يضم ستة أقسام متخصصة ضمن تصور إداري موحد،
+        مع احتفاظ المالك بالموافقة النهائية على القرارات الحساسة.
+      </p>
+      <span class="workspace-status">IN DEVELOPMENT — قيد التطوير</span>
+      <div class="workspace-nav">
+        <a href="nexaworks.html">استكشف المشروع</a>
+      </div>
+    </article>
+
+    <article class="workspace-card">
+      <span class="number">PROJECT 02</span>
+      <h2>TAKI KHALFI Portfolio</h2>
+      <p>
+        المقر الرقمي الشخصي والمهني، لتقديم المسيرة المهنية
+        والمهارات والمشاريع والرؤية المستقبلية في تجربة واحدة
+        متجاوبة مع الهاتف والكمبيوتر.
+      </p>
+      <span class="workspace-status">IN DEVELOPMENT — قيد التطوير</span>
+      <div class="workspace-nav">
+        <a href="portfolio.html">استكشف الأعمال</a>
+      </div>
+    </article>
+  </section>
+
+  <aside class="workspace-note">
+    <strong>مبدأ العمل:</strong>
+    نعرض حالة كل مشروع كما هي فعلياً.
+    الأفكار قيد البحث تبقى أفكاراً، والمشاريع قيد التطوير
+    لا تُعرض على أنها مكتملة.
+  </aside>
+
+  <nav class="workspace-nav" aria-label="Main navigation">
+    <a href="index.html">الرئيسية</a>
+    <a href="about.html">من أنا</a>
+    <a href="experience.html">المسيرة المهنية</a>
+    <a href="skills.html">المهارات</a>
+    <a href="portfolio.html">المشاريع</a>
+    <a href="vision.html">الرؤية المستقبلية</a>
+    <a href="contact.html">التواصل</a>
+  </nav>
+</main>
+
+<script data-goatcounter="https://takikhalfi.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+
+</body>
+</html>
