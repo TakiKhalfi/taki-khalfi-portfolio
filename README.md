@@ -1,2 +1,19 @@
-# taki-khalfi-portfolio
-TAKI KHALFI — Personal &amp; Business Portfolio 2027. A premium multilingual professional website showcasing my experience, skills, projects, entrepreneurship, and personal brand.
+# TAKI KHALFI — Personal Portfolio 2027
+
+A multilingual personal, professional and business portfolio.
+
+## Languages
+- Arabic (default)
+- English
+- French
+
+## Technology
+- HTML5
+- CSS3
+- Vanilla JavaScript
+
+## Local preview
+Open `index.html` in a browser.
+
+## Deployment
+This project is prepared for GitHub Pages.

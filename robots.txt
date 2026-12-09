@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://takikhalfi.github.io/taki-khalfi-portfolio/sitemap.xml
