@@ -43,6 +43,12 @@ nexaTechText:"البنية البرمجية قيد التطوير، وربط خ�
 nexaStageTitle:"المرحلة الحالية",
 nexaStageText:"العمل مستمر على تطوير النظام واختبار وظائفه وتحسين إدارة المهام والبيانات والتنسيق بين الأقسام. لا يُعرض المشروع باعتباره منتجاً نهائياً أو خدمة جاهزة للبيع.",
 nexaBackProjects:"العودة إلى معرض المشاريع",
+trainingTitle:"التكوين التقني",trainingSubtitle:"Technical Training",
+biomedTitle:"صيانة المعدات الطبية الحيوية",biomedSubtitle:"Biomedical Equipment Maintenance",
+biomedText:"دراسة تكوينية لمدة سنة خلال 2018–2019. التكوين غير مكتمل ولم يتم الحصول على شهادة.",
+numberSystemsTitle:"أساسيات الأنظمة الرقمية",numberSystemsSubtitle:"Digital Number Systems",
+numberSystemsText:"معرفة أساسية بأنظمة العد المستخدمة في المجال الرقمي والحوسبة.",
+trainingStatus:"دراسة غير مكتملة — دون شهادة",
 nexaContact:"التواصل"
 },
 en:{
@@ -89,6 +95,12 @@ nexaTechText:"The software architecture is under development. AI service integra
 nexaStageTitle:"Current Stage",
 nexaStageText:"Work continues on developing the system, testing its functions and improving task management, data handling and coordination between departments. The project is not presented as a finished product or a service ready for sale.",
 nexaBackProjects:"Back to Projects",
+trainingTitle:"Technical Training",trainingSubtitle:"Technical Training",
+biomedTitle:"Biomedical Equipment Maintenance",biomedSubtitle:"Biomedical Equipment Maintenance",
+biomedText:"One year of vocational study during 2018–2019. The training was not completed and no certificate was obtained.",
+numberSystemsTitle:"Digital Number Systems",numberSystemsSubtitle:"Digital Fundamentals",
+numberSystemsText:"Basic familiarity with number systems used in digital technology and computing.",
+trainingStatus:"Incomplete training — no certificate",
 nexaContact:"Contact"
 },
 fr:{
@@ -135,6 +147,12 @@ nexaTechText:"L’architecture logicielle est en cours de développement. L’in
 nexaStageTitle:"Étape actuelle",
 nexaStageText:"Le développement du système se poursuit, avec des tests fonctionnels et des améliorations de la gestion des tâches, des données et de la coordination entre les départements. Le projet n’est pas présenté comme un produit final ni comme un service prêt à la vente.",
 nexaBackProjects:"Retour aux projets",
+trainingTitle:"Formation technique",trainingSubtitle:"Formation technique",
+biomedTitle:"Maintenance des équipements biomédicaux",biomedSubtitle:"Maintenance biomédicale",
+biomedText:"Une année de formation durant 2018–2019. La formation n'a pas été achevée et aucun certificat n'a été obtenu.",
+numberSystemsTitle:"Systèmes de numération",numberSystemsSubtitle:"Notions fondamentales du numérique",
+numberSystemsText:"Connaissances de base des systèmes de numération utilisés dans le domaine numérique et informatique.",
+trainingStatus:"Formation non achevée — sans certificat",
 nexaContact:"Contact"
 }
 };
